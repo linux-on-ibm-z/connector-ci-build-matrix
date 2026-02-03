@@ -1,0 +1,41 @@
+{
+  "include": [
+    {
+      "name": "MariaDB 10.11",
+      "os": "ubuntu-24.04-s390x",
+      "db-type": "community",
+      "db-tag": "10.11",
+      "additional-conf": "--max_allowed_packet=40M --innodb_log_file_size=400M"
+    },
+    {
+      "name": "MariaDB 11.4",
+      "os": "ubuntu-24.04-s390x",
+      "db-type": "community",
+      "db-tag": "11.4"
+    },
+    {
+      "name": "MariaDB 11.8",
+      "os": "ubuntu-24.04-s390x",
+      "db-type": "community",
+      "db-tag": "11.8"
+    },
+    {
+      "name": "MariaDB 12.3",
+      "os": "ubuntu-24.04-s390x",
+      "db-type": "community",
+      "db-tag": "12.3"
+    },
+    {
+      "name": "MariaDB 13.0",
+      "os": "ubuntu-24.04-s390x",
+      "db-type": "community",
+      "db-tag": "13.0"
+    },
+    {
+      "name": "MariaDB 13.1 dev",
+      "os": "ubuntu-24.04-s390x",
+      "db-type": "community",
+      "db-tag": "13.1"
+    }
+  ]
+}
