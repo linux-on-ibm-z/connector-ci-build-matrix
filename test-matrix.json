@@ -22,12 +22,6 @@
       "install-type": "local"
     },
     {
-      "name": "MariaDB 10.6",
-      "os": "ubuntu-latest",
-      "db-type": "community",
-      "db-tag": "10.6"
-    },
-    {
       "name": "MariaDB 10.11",
       "os": "ubuntu-latest",
       "db-type": "community",
@@ -47,28 +41,22 @@
       "db-tag": "11.8"
     },
     {
-      "name": "MariaDB 12.0",
-      "os": "ubuntu-latest",
-      "db-type": "community",
-      "db-tag": "12.0"
-    },
-    {
-      "name": "MariaDB 12.1",
-      "os": "ubuntu-latest",
-      "db-type": "community",
-      "db-tag": "12.1"
-    },
-    {
-      "name": "MariaDB 12.2",
-      "os": "ubuntu-latest",
-      "db-type": "community",
-      "db-tag": "12.2"
-    },    
-    {
       "name": "MariaDB 12.3",
       "os": "ubuntu-latest",
       "db-type": "community",
       "db-tag": "12.3"
+    },
+    {
+      "name": "MariaDB 13.0 dev",
+      "os": "ubuntu-latest",
+      "db-type": "dev",
+      "db-tag": "13.0"
+    },
+    {
+      "name": "MariaDB 13.1 dev",
+      "os": "ubuntu-latest",
+      "db-type": "dev",
+      "db-tag": "13.1"
     },
     {
       "name": "MariaDB 10.6 ES",
