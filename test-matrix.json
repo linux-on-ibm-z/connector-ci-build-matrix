@@ -47,9 +47,9 @@
       "db-tag": "12.3"
     },
     {
-      "name": "MariaDB 13.0 dev",
+      "name": "MariaDB 13.0",
       "os": "ubuntu-latest",
-      "db-type": "dev",
+      "db-type": "community",
       "db-tag": "13.0"
     },
     {
