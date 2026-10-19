@@ -84,6 +84,12 @@
       "maxscale-tag": "latest"
     },  
     {
+      "name": "MariaDB 12.3 ES",
+      "os": "ubuntu-latest",
+      "db-type": "enterprise",
+      "db-tag": "12.3"
+    },        
+    {
       "name": "MySQL 8.4",
       "os": "ubuntu-latest",
       "db-type": "mysql",
